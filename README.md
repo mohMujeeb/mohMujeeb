@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @mohMujeeb
-- 👀 I’m interested in Python, Machine Learning and Web Development
-- 🌱 I’m currently learning Data Structure and Algorithms and Django
+- 👀 I’m interested in Python, Machine Learning, Deep Learning, LLMs and Web Development
+- 🌱 I’m currently into AI Reserch.
 - ⚡ I code to solve problems
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mohMujeeb&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
